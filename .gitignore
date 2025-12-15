@@ -1,0 +1,12 @@
+# Composer
+/vendor/
+
+# Environnement
+.env
+
+# Logs / cache
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

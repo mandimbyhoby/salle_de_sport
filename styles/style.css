@@ -1,0 +1,1143 @@
+body {
+    background-color: #ffffff;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden; 
+}
+
+main{
+   
+    color: whitesmoke; /* Texte sombre dans le main */
+    margin-top: -60px;
+}
+
+@keyframes fond {
+    0% {
+        background-color: #f0f0f0;
+    }
+    50% {
+        background-color: #e0e0e0;
+    }
+    100% {
+        background-color: #f0f0f0;
+    }
+}
+ 
+
+header, footer {
+    background-color: #f8f9fa;
+    color: #000000;
+}
+
+/* Mode sombre */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+main.dark-mode {
+    background-color: #333333; /* Fond sombre dans le main */
+    color: #ffffff; /* Texte clair dans le main */
+}
+
+
+/* Titres et texte en mode sombre */
+body.dark-mode h1, body.dark-mode h2, body.dark-mode h3, body.dark-mode p, body.dark-mode th, body.dark-mode td, body.dark-mode label  {
+    color: #ffffff; /* Titres et texte en clair */
+}
+
+body.dark-mode a {
+    color: #ffffff; /* Liens en clair */
+}
+
+/* Mode clair pour les titres et textes */
+body h1, body h2, body h3, body p, body th, body td, body label {
+    color: #000000; /* Titres et texte sombres en mode clair */
+}
+
+
+body a {
+    color: #000000; /* Liens sombres en mode clair */
+}
+/* Bouton pour basculer le thème */
+#themeToggle {
+    position: fixed;
+    top: 30px;
+    right: 170px;
+    z-index: 1000;
+}
+.parallax {
+    position: relative;
+    background: #000;
+}
+.parallax video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5;
+}
+.parallax .hero-content {
+    position: relative;
+    color: #fff;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Barre de progression */
+#scrollIndicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 5px;
+    background-color: #007bff;
+    z-index: 9999;
+    transition: width 0.3s;
+}
+
+/* Icônes de réseaux sociaux */
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+}
+.social-icon img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+.social-icon:hover img {
+    transform: scale(1.1);
+}
+
+/* Mode sombre */
+body.dark-mode {
+    background-color: #121212;
+    color: #fff;
+}
+body.dark-mode header, body.dark-mode footer {
+    background-color: #1f1f1f;
+}
+body.dark-mode .btn-primary {
+    background-color: #444;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    animation: navbar 5s ease-out;
+    opacity: 0.7;
+   
+}
+.navbar a:hover, .navbar button:hover {
+    color: #ffcc00; /* Couleur des liens et boutons au survol */
+}
+
+/* Si vous voulez que la couleur du fond soit plus forte lors du survol */
+.navbar:hover {
+    opacity: 1; /* Annule l'opacité survolée */
+}
+
+
+@keyframes navbar {
+    0% {
+        top: -100px;
+        opacity: 0;
+    }
+    100% {
+        top: 0;
+        opacity: 1;
+    }
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    animation: brand 5s ease-in-out;
+}
+
+@keyframes brand {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.navbar-brand img {
+    height: 120px; /* Ajustez la hauteur du logo */
+    width: 15vh; /* Maintient les proportions du logo */
+    transition: transform 0.3s ease, filter 0.3s ease; /* Effet de transition lors du survol */
+
+}
+/* Effet au survol du logo */
+.navbar-brand img:hover {
+    transform: scale(1.1); /* Agrandit légèrement le logo au survol */
+    filter: brightness(1.2); /* Augmente la luminosité du logo au survol */
+}
+/* Pour ajuster le contraste et rendre le logo plus visible sur fond sombre */
+.navbar-dark .navbar-brand img {
+    filter: brightness(1.3); /* Assurez-vous que le logo est lumineux */
+}
+/* Vous pouvez aussi ajouter une ombre légère au logo */
+.navbar-brand img {
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.4);
+}
+
+.navbar-nav {
+    list-style: none;
+    margin: 10px;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    float: inline-start;
+    margin-left: 300px;
+    animation: nav 5s ease-in-out;
+}
+
+@keyframes nav {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.navbar-nav li {
+    margin-right: 20px;
+    animation: li 5s ease-in-out;
+}
+
+@keyframes li {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.navbar-nav a {
+    color: #fff;
+    text-decoration: none;
+    animation: a 5s ease-in-out;
+}
+
+@keyframes a {
+    0% {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#hero {
+    
+    color: #fff;
+    padding: 2em;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: hero 10s ease-in-out;
+}
+
+@keyframes hero {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+#hero video {
+    width: 2180px;
+    height: 100vh;
+    object-fit: cover;
+    opacity: 0.5;
+    position: absolute;
+    top: 0;
+    left: -400px;
+    animation: video 10s ease-in-out;
+    
+}
+
+@keyframes video {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0.5;
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    animation: content 10s ease-in-out;
+}
+
+@keyframes content {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    animation: h1 10s infinite;
+}
+
+@keyframes h1 {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    animation: p 10s ease-in-out;
+}
+
+@keyframes p {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hero-content button {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    animation: button 10s ease-in-out;
+}
+
+@keyframes button {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#equipements {
+    padding: 2em;
+    animation: equipements 10s;
+}
+
+@keyframes equipements {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+#equipements h2 {
+    margin-bottom: 10px;
+    animation: h2 10s infinite;
+}
+
+@keyframes h2 {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#equipements img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+@keyframes equip-img {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#activites {
+    padding: 2em;
+    animation: activites 10s;
+}
+
+@keyframes activites {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+#activites h2 {
+    margin-bottom: 10px;
+    animation: h2 10s infinite;
+}
+
+@keyframes h2 {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#activites img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+@keyframes activ-img {
+    0% {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+#activites img:hover,
+#equipements img:hover {
+    transform: scale(1.1); /* Zoom sur l'image */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Ombre ajoutée */
+}
+
+#nos-coach {
+    padding: 2em;
+    animation: nos-coach 10s ease-in-out;
+}
+
+@keyframes nos-coach {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+#nos-coach h2 {
+    margin-bottom: 10px;
+    animation: h2 10s infinite;
+}
+
+#nos-coach .coach-slider {
+    overflow: hidden;
+    position: relative;
+}
+
+#nos-coach .coach-item {
+    display: none; /* Masquer tous les éléments par défaut */
+    text-align: center;
+}
+
+#nos-coach .coach-item.active {
+    display: block; /* Afficher uniquement l'élément actif */
+}
+
+#nos-coach .coach-item img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10%;
+    margin-bottom: 10px;
+    animation: coach-img 0.5s ease-in-out;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+#nos-coach .coach-item img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes coach-img {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#nos-coach .coach-item h3 {
+    font-size: 20px;
+    animation: h3 0.5s ease-in-out;
+}
+
+@keyframes h3 {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#nos-coach .prev-button,
+#nos-coach .next-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    line-height: 40px;
+    text-align: center;
+    opacity: 0.5;
+    transition: opacity 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#nos-coach .prev-button:hover,
+#nos-coach .next-button:hover {
+    opacity: 1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+#nos-coach .prev-button {
+    left: 10px;
+}
+
+#nos-coach .next-button {
+    right: 10px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    #nos-coach .coach-item img {
+        width: 300px;
+        height: 300px;
+    }
+
+    #nos-coach .prev-button,
+    #nos-coach .next-button {
+        width: 30px;
+        height: 30px;
+        font-size: 20px;
+        line-height: 30px;
+    }
+}
+
+/* Section Tarifs */
+#tarifs {
+    display: flex;
+    flex-direction: column; /* La section est en colonne pour commencer par le texte */
+    align-items: center;
+    gap: 40px;
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    background-color: #fff;
+    
+}
+
+/* Introduction des tarifs */
+.tarifs-intro {
+    text-align: center;
+    padding: 30px;
+    background:white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 800px;
+    color:white;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 1s ease-out;
+    height: 50vh;
+}
+/* Animation Fade-in */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+* Effet lumineux sur le fond */
+.tarifs-intro::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    filter: blur(100px);
+    animation: pulse 4s infinite;
+}
+.tarifs-intro::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    filter: blur(100px);
+    animation: pulse 4s infinite;
+}
+/* Animation de pulsation lumineuse */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+}
+
+/* Texte attractif */
+.tarifs-intro h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    background: linear-gradient(90deg, #f39c12, #e74c3c, #9b59b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientText 3s ease-in-out infinite;
+}
+/* Animation de couleur du texte */
+@keyframes gradientText {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.tarifs-intro p {
+    font-size: 1.3rem;
+    color: #333;
+    margin: 0 auto;
+    max-width: 700px;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif; /* Utilisation de la police Poppins */
+}
+/* Bouton Call-to-Action */
+.tarifs-intro .btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    background: #e67e22;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.tarifs-intro .btn:hover {
+    background-color: #d35400;
+    transform: scale(1.05);
+}
+
+/* Conteneur des boxes */
+.pricing-container {
+    display: flex; /* Affiche les boxes côte à côte */
+    flex-wrap: wrap; /* Permet le retour à la ligne sur petits écrans */
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    margin: 40px 0;
+}
+
+/* Boîtes tarifaires */
+.pricing-box {
+    position: relative;
+    flex: 1 1 300px; /* Largeur flexible avec minimum de 300px */
+    max-width: 300px; /* Largeur maximale pour maintenir une cohérence */
+    padding: 20px;
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Ajout d'une image à chaque box via ::before */
+.pricing-box::before {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-top-left-radius: 13px;
+    border-top-right-radius: 13px;
+    margin-bottom: 15px;
+}
+
+/* Images spécifiques */
+.pricing-box.mensuel::before {
+    background-image: url('../images/box1.webp');
+}
+
+.pricing-box.annuel::before {
+    background-image: url('../images/box2.webp');
+}
+
+.pricing-box.pro::before {
+    background-image: url('../images/box3.webp');
+}
+
+/* Effet au survol */
+.pricing-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Contenu des boîtes */
+.pricing-box h2 {
+    font-size: 1.8rem;
+    color: #333;
+    margin: 20px 0 10px 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.pricing-box .price {
+    font-size: 2rem;
+    color: #6c63ff;
+    margin: 10px 0;
+}
+
+.pricing-box .price span {
+    font-size: 1rem;
+    color: #666;
+}
+
+.pricing-box .offer {
+    font-size: 1rem;
+    color: #1abc9c;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.pricing-box .features {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    text-align: left;
+}
+
+.pricing-box .features li {
+    font-size: 0.9rem;
+    color: #555;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.pricing-box .btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #6c63ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.pricing-box .btn:hover {
+    background-color: #5348cc;
+}
+
+.pricing-box .fee {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Styles spécifiques à l'offre PRO */
+.pricing-box.pro {
+    border: 2px solid #ff9800;
+}
+
+.pricing-box.pro h2 {
+    color: #ff9800;
+}
+
+
+/* Mode sombre */
+body.dark-mode #tarifs {
+    background-color: #121212;
+}
+
+body.dark-mode .tarifs-intro {
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+body.dark-mode .pricing-box {
+    background-color: #333;
+    border-color: #444;
+    color: #fff;
+}
+
+body.dark-mode .pricing-box h2 {
+    color: #fff;
+}
+
+body.dark-mode .pricing-box .price {
+    color: #1abc9c;
+}
+
+body.dark-mode .pricing-box .features li {
+    color: #ccc;
+    border-bottom-color: #444;
+}
+
+body.dark-mode .pricing-box .btn {
+    background-color: #1abc9c;
+}
+
+body.dark-mode .pricing-box .btn:hover {
+    background-color: #16a085;
+}
+
+body.dark-mode .pricing-box .fee {
+    color: #bbb;
+}
+
+body.dark-mode .pricing-box.pro {
+    border-color: #ff9800;
+}
+
+body.dark-mode .pricing-box.pro h2 {
+    color: #ff9800;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .pricing-container {
+        gap: 20px;
+    }
+    .pricing-box {
+        flex: 1 1 calc(50% - 20px);
+        max-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .pricing-box {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+
+#contact {
+    padding: 2em;
+    animation: contact 10s;
+}
+
+@keyframes contact {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+#contact h2 {
+    margin-bottom: 10px;
+    animation: h2 10s infinite;
+}
+
+#contact label {
+    display: block;
+    margin-bottom: 10px;
+    animation: label 10s ease-in-out;
+}
+
+@keyframes label {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#contact .form-group {
+    margin-bottom: 20px;
+}
+
+#contact input, #contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    animation: input 10s ease-in-out;
+}
+
+@keyframes input {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#contact button[type="submit"] {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    animation: button 10s ease-in-out;
+}
+#Bienvenue, #decouverte, #reserve{
+    color: #f8f9fa;
+}
+
+/* Styles pour les modals */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    max-height: 90%; /* Limiter la hauteur à 90% de l'écran */
+    overflow-y: auto; /* Ajoute un défilement interne si le contenu dépasse */
+   
+}
+
+.modal-content h2 {
+    margin-top: 0;
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+#showRegister {
+    background-color: #6c757d;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#showRegister:hover {
+    background-color: #5a6268;
+}
+#registerModal h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+#registerModal input {
+    width: 100%; /* Prend toute la largeur disponible de la boîte */
+    max-width: 400px; /* Limite la largeur maximale à 400px */
+    padding: 10px; /* Ajoute un espace interne pour plus de lisibilité */
+    margin-bottom: 15px; /* Ajoute de l'espace entre les champs */
+    box-sizing: border-box; /* Inclut les bordures dans la largeur */
+}
+
+
+.modal-content form label {
+    display: block; /* Affiche le label comme un bloc */
+    margin-bottom: 5px; /* Ajoute un espacement sous le label */
+    font-weight: bold; /* Rend le texte en gras */
+    color: #000; /* Assure une couleur contrastée */
+    font-size: 14px; /* Taille du texte */
+}
+
+.modal-content form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.modal-content form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.modal-content form button:hover {
+    background-color: #0056b3;
+}
+
+.modal-content p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #000; /* Couleur du texte */
+    text-align: center; /* Centrer les liens */
+}
+.modal-content p a {
+    color: #007bff; /* Couleur des liens */
+    text-decoration: none; /* Supprime le soulignement */
+}
+
+.modal-content p a:hover {
+    text-decoration: underline; /* Ajoute un soulignement au survol */
+}
+#inscrire{
+    color: #000;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    animation: footer 10s ease-in-out;
+}
+
+footer .social-media {
+    margin-bottom: 1em;
+}
+
+footer .social-media a {
+    margin: 0 10px;
+    display: inline-block;
+    transition: transform 0.3s ease-in-out, opacity 0.3s;
+}
+
+footer .social-media a:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+footer .social-media img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 50%; /* Arrondi pour les icônes */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
